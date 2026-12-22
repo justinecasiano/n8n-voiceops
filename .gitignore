@@ -1,0 +1,17 @@
+# Environment & local secrets
+.env
+.env.*
+!.env.example
+
+# n8n local data, SQLite databases & backups
+n8n_data/
+*.sqlite
+*.sqlite3
+*.db
+backups/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
